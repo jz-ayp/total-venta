@@ -14,13 +14,13 @@
   Cantidad comprada: 5
   Precio unitario: 100
   
-  Total de la compra: 500
+  Total de la compra: 500.0
   
   
   Cantidad comprada: 50
   Precio unitario: 100
   
-  Total de la compra: 4750
+  Total de la compra: 4750.0
   ```
   
 - Prueba tu programa corriéndolo varias veces con diferentes entradas. Verifica que tu algoritmo produzca las salidas correctas. Pon atención especial a los casos que pudieran ser problemáticos de manejar (casos límite).
@@ -33,8 +33,8 @@ Completa este y el resto de los ejercicios y compila, para cada ejercicio, el en
 ## Casos de prueba de ejemplo
 | Entradas | Salidas |
 |:---------|:--------|
-| `5`<br>`100` | `500` |
-| `50`<br>`100` | `4750` |
+| `5`<br>`100` | `500.0` |
+| `50`<br>`100` | `4750.0` |
 
 ## Rúbrica
 Verifica tu entrega contra la rúbrica disponible en Canvas para maximizar tu calificación.
